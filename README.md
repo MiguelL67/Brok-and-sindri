@@ -66,6 +66,8 @@ Il n'y a aucun jeux sur l'histoire de Brok et Sindri. Le jeux offre une perspect
 
 <img width="1344" height="756" alt="Gemini_Generated_Image_v41793v41793v417" src="https://github.com/user-attachments/assets/436bedc0-a9b5-4db0-b2cb-4d6a447c2d5e" />
 
+<img width="1344" height="756" alt="Gemini_Generated_Image_n1f569n1f569n1f5" src="https://github.com/user-attachments/assets/c1c5ff88-fc88-417b-a9f5-b948d2981f29" />
+
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
