@@ -1,6 +1,6 @@
 # Brok and Sindri
 
-Phrase choc : ...
+Phrase choc : Séparés par leurs chemins, réunis par la forge.
 
 - Type de projet : jeu vidéo
 - Auteur : Miguel Lopes
