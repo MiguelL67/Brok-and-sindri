@@ -71,65 +71,66 @@ Il n'y a aucun jeux sur l'histoire de Brok et Sindri. Le jeux offre une perspect
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+<img width="1344" height="756" alt="Gemini_Generated_Image_3f46428f37e149d6" src="https://github.com/user-attachments/assets/3b93db05-0818-4590-8f34-1bc37effbf30" />
+
 
 ## 5. Le plan de développement
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Rédiger le GDD (gameplay en vue du dessus/isométrique, compagnon IA, mini-jeu de forge et histoire des frères Huldra).
+- Tâche : Définir la direction artistique en pixel art (sprites de Brok, Sindri et ennemis, décors enneigés, UI).
+- Tâche : Créer un prototype jouable (déplacements, IA du compagnon et base du mini-jeu de forge).
+- Intervenants : Game designer, développeur, pixel artist, sound designer.
+- Livrable de fin de phase : Prototype jouable de base, GDD validé et style visuel figé.
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Intégrer les niveaux enneigés, les ennemis (Draugrs), les combats et le comportement du compagnon IA.
+- Tâche : Développer le mini-jeu complet de forge (timing de frappe, température, combo et améliorations d'équipement) ainsi que la narration sur la séparation des frères.
+- Tâche : Produire les sprites, animations en pixel art, effets visuels, musiques et bruitages.
+- Intervenants : Développeur, game designer, pixel artists, sound designer / compositeur.
+- Livrable de fin de phase : Version jouable complète (contenu principal, combat, forge et audio intégrés).
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Corriger les bugs, équilibrer la difficulté du combat et du mini-jeu de forge, et peaufiner l'interface et les transitions.
+- Tâche : Optimiser les performances et tester la manette/clavier sur les plateformes visées.
+- Tâche : Préparer la version finale (build), la page d'accueil et les éléments promotionnels.
+- Intervenants : Développeur, game designer, testeurs (QA), pixel artist.
+- Livrable de fin de phase : Version finale stable (Gold) prête pour la mise en ligne.
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Publier le jeu, déployer les correctifs rapides et suivre les retours des joueurs.
+- Tâche : Assurer le support technique et la maintenance de base après le lancement.
+- Tâche : Analyser les statistiques de jeu et la rétention pour guider d'éventuelles mises à jour.
+- Intervenants : Développeur, producteur / éditeur, community manager.
+- Livrable (ou mesure de succès) : Jeu en ligne stable, évaluations positives des joueurs et objectifs de téléchargements/rétention atteints.
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : La portée du projet (combat, IA compagnon et forge) est trop ambitieuse pour une petite équipe. (solution : limiter le jeu à quelques zones clés et un mini-jeu de forge court mais rejouable.)
+- Risque 2 : La gestion du droit d'auteur ou de l'inspiration liée à God of War et aux frères Huldra pose problème lors d'une diffusion publique. (solution : positionner le projet comme un fan-game gratuit / projet étudiant ou adapter les noms et éléments visuels si une sortie commerciale est visée.)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Remerciements dans les crédits et accès anticipé à une démo jouable. |
+| 2 | Fond d'écran en pixel art (page d'accueil / forge) et accès au journal de développement. |
+| 3 | Proposition d'une arme ou d'une amélioration à forger dans le jeu et accès à la version complète. |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Publier de courts extraits GIF/vidéo en pixel art montrant le mini-jeu de forge et l'IA compagnon sur les réseaux sociaux et communautés de jeux rétro/indés. (pourquoi elle rejoint le public cible : les amateurs de pixel art, de RPG d'action et de l'univers nordique réagissent rapidement aux visuels dynamiques et aux mécaniques de gameplay lisibles.)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : Combiner une exploration en vue du dessus avec un compagnon IA et un mini-jeu de forge rythmé centré sur la relation et la séparation de Brok et Sindri.
+- Ce qui le distingue de la concurrence : Il met en valeur deux personnages secondaires emblématiques dans un style pixel art soigné et une narration intime plutôt que de simplement copier le gameplay principal du jeu d'origine.
+- Pourquoi il pourrait attirer des contributeurs : L'univers est immédiatement reconnaissable, les mécaniques de forge et de pixel art sont agréables à fabriquer et à tester, et le périmètre reste réaliste pour un projet créatif ou étudiant.
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- « Écran d'accueil pixel art de Brok et Sindri », par [Miguel], [Source : Généré sur gemini], [Licence : Free use]
+- « Effets de forge et ambiance nordique », par [Miguel], [Source : Généré sur gemini], [Licence : Free use]
+- Contenu généré par IA : Gemini (génération d'images), requête utilisée : page d'accueil, gameplay en vue du dessus et mini-jeu de forge en pixel art centrés sur Brok et Sindri.
